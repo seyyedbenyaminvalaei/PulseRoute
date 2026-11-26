@@ -1,0 +1,2 @@
+export const MAX_HOP_OPTIONS = [8, 12, 18, 24, 30]
+export const TIMEOUT_OPTIONS = [300, 500, 750, 900, 1200, 1500, 2000, 3000]

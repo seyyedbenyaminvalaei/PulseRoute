@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="pulse" x1="8" y1="40" x2="56" y2="24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C6F432" />
+      <stop offset="1" stop-color="#5EEAD4" />
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0A0C11" />
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="15.25" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.5" />
+  <path
+    d="M10.5 36.5h8.4l4.3-12.1 6.9 22.2 5.5-16.2 3.9 6.1h14"
+    fill="none"
+    stroke="url(#pulse)"
+    stroke-width="3.3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    filter="url(#glow)"
+  />
+  <circle cx="10.5" cy="36.5" r="2.6" fill="#C6F432" />
+  <circle cx="53.5" cy="36.5" r="3.1" fill="#5EEAD4" />
+  <circle cx="53.5" cy="36.5" r="6.4" fill="#5EEAD4" opacity="0.14" />
+</svg>
